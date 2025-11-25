@@ -1,0 +1,95 @@
+export const RAMEN_LIST = [
+  // 인기 라면
+  {
+    id: 1,
+    name: "신라면",
+    brand: "농심",
+    type: "cup",
+    time: 20,
+    emoji: "🌶️",
+    popular: true,
+  },
+  {
+    id: 2,
+    name: "진라면 매운맛",
+    brand: "오뚜기",
+    type: "cup",
+    time: 180,
+    emoji: "🔥",
+    popular: true,
+  },
+  {
+    id: 3,
+    name: "불닭볶음면",
+    brand: "삼양",
+    type: "pack",
+    time: 300,
+    emoji: "🐔",
+    popular: true,
+  },
+  {
+    id: 4,
+    name: "짜파게티",
+    brand: "농심",
+    type: "pack",
+    time: 240,
+    emoji: "🍝",
+    popular: true,
+  },
+  {
+    id: 5,
+    name: "너구리",
+    brand: "농심",
+    type: "cup",
+    time: 180,
+    emoji: "🦝",
+    popular: true,
+  },
+
+  // 일반 라면
+  {
+    id: 6,
+    name: "신라면 블랙",
+    brand: "농심",
+    type: "cup",
+    time: 240,
+    emoji: "🖤",
+  },
+  {
+    id: 7,
+    name: "안성탕면",
+    brand: "농심",
+    type: "cup",
+    time: 180,
+    emoji: "🥘",
+  },
+  {
+    id: 8,
+    name: "참깨라면",
+    brand: "오뚜기",
+    type: "cup",
+    time: 180,
+    emoji: "🌱",
+  },
+  {
+    id: 9,
+    name: "꼬꼬면",
+    brand: "팔도",
+    type: "pack",
+    time: 240,
+    emoji: "🐓",
+  },
+  {
+    id: 10,
+    name: "팔도비빔면",
+    brand: "팔도",
+    type: "pack",
+    time: 300,
+    emoji: "🥗",
+  },
+];
+
+export const RAMEN_TYPES = {
+  CUP: "cup",
+  PACK: "pack",
+};
